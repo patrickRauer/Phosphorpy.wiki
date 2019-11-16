@@ -16,5 +16,7 @@ ds.magnitudes.plot.hist('u')
 # plot the u, g and r magnitude distribution at once
 ds.magnitudes.plot.hist(['u', 'g', 'r'])
 ```
-![output_6_0](uploads/bf60081aecd2872990cf75155b89b6e7/output_6_0.png)
-![output_6_1](uploads/e5da5b56b1f2d7fe5886e2e02539258a/output_6_1.png)
+![output_6_0](https://user-images.githubusercontent.com/29750318/68992587-b3401400-086d-11ea-8632-79b2da3a5a01.png)
+![output_6_1](https://user-images.githubusercontent.com/29750318/68992595-cd79f200-086d-11ea-872d-2194505932ac.png)
+
+
