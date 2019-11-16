@@ -20,7 +20,7 @@ ds.plot.equatorial_coordinates()
 ```
 
 
-![output_4_0](uploads/c96b1121c8df75aceeb3e3d00edc766f/output_4_0.png)
+![output_4_0](https://user-images.githubusercontent.com/29750318/68992637-45e0b300-086e-11ea-9787-9e73e25b93f0.png)
 
 
 or in Galactic coordinates
@@ -31,7 +31,7 @@ ds.plot.galactic_coordinates()
 ```
 
 
-![output_6_0](uploads/3bb048a953f8a023cc514ab681afd4dd/output_6_0.png)
+![output_6_0](https://user-images.githubusercontent.com/29750318/68992640-4c6f2a80-086e-11ea-888a-b123bf190ff4.png)
 
 
 The coordinate system can do more and we will come back to that later.
@@ -67,11 +67,11 @@ ds.magnitudes.plot.hist(['u', 'g'])
 ds.plot.magnitude_hist(['u', 'g'])
 ```
 
-![output_12_0](uploads/d726e6b1c3c563acfb9214cefb704664/output_12_0.png)
+![output_12_0](https://user-images.githubusercontent.com/29750318/68992642-542ecf00-086e-11ea-89b2-db394370f840.png)
 
 
 
-![output_12_1](uploads/11739c69b4b0b0362646094ef74450fd/output_12_1.png)
+![output_12_0](https://user-images.githubusercontent.com/29750318/68992642-542ecf00-086e-11ea-89b2-db394370f840.png)
 
 
 ### Extinction
@@ -107,7 +107,7 @@ ds.colors.plot.color_color('2mass')
 
 
 
-![output_18_1](uploads/3c0c32de76c4dbe375bdfaecb528151d/output_18_1.png)
+![output_18_1](https://user-images.githubusercontent.com/29750318/68992643-6446ae80-086e-11ea-9ce8-6c27519cf682.png)
 
 
 Besides the actual use of colors to identify the object, colors can also be used to detect outliers in the data. An outlier is an object, whose colors are not in or close to the majority of the astrophysical objects (see [outlier detection](outlier-detection) for more details). To let **Phosphorpy** find the outliers you have to call the method **outlier_detection**
@@ -121,7 +121,7 @@ ds.colors.plot.color_color('2mass')
 
 
 
-![output_20_1](uploads/4356214c86a4c55f8d13f5035b635bb3/output_20_1.png)
+![output_20_1](https://user-images.githubusercontent.com/29750318/68992644-67da3580-086e-11ea-9e82-4372d879676e.png)
 
 
 ### Flux and SED
@@ -268,7 +268,7 @@ ds.flux.plot.sed(4, x_log=True, y_log=True)
 ```
 
 
-![output_28_0](uploads/296ae48b98fb4d9b22f84856576fcf7a/output_28_0.png)
+![output_28_0](https://user-images.githubusercontent.com/29750318/68992645-6ad52600-086e-11ea-98b3-5e9321f1b2f6.png)
 
 
 and **Phosphorpy** will create an SED plot with logarithmic x- and y-axis.
@@ -285,7 +285,7 @@ ds.images('PS', 4, './images')
 ds.all_images('PS', './images')
 ```
 
-![output_30_0](uploads/b9650c6628bf9a67015dd704df8e0fd4/output_30_0.png)
+![output_30_0](https://user-images.githubusercontent.com/29750318/68992648-6f99da00-086e-11ea-90a4-8b9041dd38e7.png)
 
 
 The other external source of data available is the [Catalina Sky Survey](http://nesssi.cacr.caltech.edu/DataRelease/), which may provide well sampled light curves for selected sources.
