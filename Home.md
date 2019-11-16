@@ -14,9 +14,8 @@ pip install Phosphorpy
 Getting started:
 * [Example study showing phosphorpy functionality](Example) 
 
-Documentation per subpackage _(should this list show all the pages available?)_:
-* [Magnitude](Magnitude)
-* [Color](Color)
+Documentation of the main subpackage:
+* [Magnitude](Magnitude) 
 * [Flux](Flux)
 * [Astrometry](Astrometry)
 * [Other](Other)
