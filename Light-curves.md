@@ -29,7 +29,7 @@ ds.light_curves.plot.plot_light_curve(2)
 ```
 
 
-![output_4_0](uploads/082fc0077833c5f4097097933b4e66fb/output_4_0.png)
+![output_4_0](https://user-images.githubusercontent.com/29750318/68992607-f1d5ce80-086d-11ea-8b18-cfa341e09c95.png)
 
 
 Multiple light curves in the same plot are also possible 
@@ -39,7 +39,7 @@ Multiple light curves in the same plot are also possible
 ds.light_curves.plot.plot_light_curve([2, 3, 4])
 ```
 
-![output_6_0](uploads/7869eb96d545f4fefaa8d8f6db91b44b/output_6_0.png)
+![output_6_0](https://user-images.githubusercontent.com/29750318/68992611-fac6a000-086d-11ea-9266-e61f5eaf0bf9.png)
 
 
 ### Light curve statistics
