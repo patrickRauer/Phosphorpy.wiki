@@ -19,7 +19,7 @@ ds.flux.plot.sed(1, x_log=True, y_log=True)
 ```
 
 
-![output_6_0](uploads/8c0bbe9ec3f8f6ea7e2805eefdd4c466/output_6_0.png)
+![output_6_0](https://user-images.githubusercontent.com/29750318/68992624-221d6d00-086e-11ea-9fad-f673d712ee59.png)
 
 
 
