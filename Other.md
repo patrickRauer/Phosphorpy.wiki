@@ -25,8 +25,7 @@ We start with a data-set **ds** with a set of coordinates in it. After that, a s
 ds.images('PS', 1, './images/')
 ```
 
-
-![output_2_0](uploads/7181af2e208d9a9db2310f2b64d898b3/output_2_0.png)
+![output_2_0](https://user-images.githubusercontent.com/29750318/68992683-c4d5eb80-086e-11ea-9027-0cb120899c0a.png)
 
 
 and it will be stored in 'images' with the coordinates as the image name. If the a SDSS image is required instead of a Pan-STARRS image, 'PS' has to replaced with 'SDSS'.<br>
@@ -38,7 +37,7 @@ ds.images('PS', 1, './images/', bands=['y', 'z', 'r'])
 ```
 
 
-![output_4_0](uploads/61ff3cfdcb96f9f01806478b7ca4f0e2/output_4_0.png)
+![output_4_0](https://user-images.githubusercontent.com/29750318/68992684-ca333600-086e-11ea-87f2-0da2aabbf734.png)
 
 
 It doesn't matter if the bands are in a tuple, a list or a numpy array as long they have three elements.
@@ -51,7 +50,7 @@ ds.images('PS', 1, './images/', size=1*u.arcmin)
 ```
 
 
-![output_6_0](uploads/d4b76959e9e8f01e11161e42db09eaab/output_6_0.png)
+![output_6_0](https://user-images.githubusercontent.com/29750318/68992685-cd2e2680-086e-11ea-8551-8c91363e6c4d.png)
 
 
 **WARNING**: SDSS provides the images from the camera directly and not like Pan-STARRS a combined cutout. Therefore the image with the closest coordinates is taken and because of that, it can happen, that a target will be at the edge of the image.
